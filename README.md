@@ -1,40 +1,50 @@
+<div align="center">
+
 # Obsivium
 
-Full-stack developer and hardware engineer interested in network automation and low-level software design. 
+**Software. Systems. Hardware.**
+
+I build web applications, automate infrastructure, and turn hardware ideas into working prototypes.
+
+[![Website](https://img.shields.io/badge/obsivium.com-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://obsivium.com)
+[![Explore my projects](https://img.shields.io/badge/Explore_my_projects-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Obsivium?tab=repositories)
+
+</div>
 
 ---
 
-## Technical Ability
+## About me
 
-* **Languages:** 
-![Python](https://img.shields.io/badge/Python-333333?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-333333?style=flat-square&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-333333?style=flat-square&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/Javascript-333333?style=flat-square&logo=javascript&logoColor=white)
+I'm a full-stack developer and hardware builder interested in the connection between applications, the systems they run on, and the devices they control.
 
-* **Systems & Infrastructure:** 
-![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) 
-![Proxmox](https://img.shields.io/badge/Proxmox-333333?style=flat-square&logo=proxmox&logoColor=white) 
-![Embedded Firmware](https://img.shields.io/badge/Embedded_Firmware-333333?style=flat-square&logo=microbit&logoColor=white)
-![Custom Networking](https://img.shields.io/badge/Custom_Networking-333333?style=flat-square&logo=wireshark&logoColor=white)
+My work spans network automation, Linux infrastructure, low-level software, and physical prototyping. I enjoy understanding how a system works, simplifying its moving parts, and building tools I can use myself.
 
-* **Hardware & Prototyping:** 
-![Microcontrollers](https://img.shields.io/badge/Microcontrollers-333333?style=flat-square&logo=esphome&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-333333?style=flat-square&logo=raspberrypi&logoColor=white)
-![CAD Design](https://img.shields.io/badge/CAD_Design-333333?style=flat-square&logo=autodesk&logoColor=white)
-![Additive Manufacturing](https://img.shields.io/badge/Additive_Manufacturing-333333?style=flat-square&logo=render&logoColor=white)
+## Selected projects
 
----
+| Project | What it does |
+| --- | --- |
+| [**OBSİ OS**](https://github.com/Obsivium/Obsi-OS) | A personal workstation hypervisor with a native GTK4 shell, KVM workspaces, and LVM thin snapshots. |
+| [**CloudTunnel**](https://github.com/Obsivium/CloudTunnel) | Automates Playit.gg tunnel setup and Cloudflare DNS updates for local servers, including Minecraft SRV records. Currently in alpha. |
+| [**Cool VSCode**](https://github.com/Obsivium/Cool-VSCode) | A customized VS Code setup with themes, extensions, and AI assistant configuration, based on Elegant VS Code. |
 
-## Engineering Philosophy
+[Browse all repositories →](https://github.com/Obsivium?tab=repositories)
 
-I build at the intersection of software and physical hardware. Whether deploying automated network scripts, developing low-level implementations, or modeling functional mechanical systems, I focus on clean architecture, high scannability, and robust performance.
+## Tools & technologies
 
----
+| Area | Technologies & interests |
+| --- | --- |
+| **Languages** | Python · C++ · C · JavaScript |
+| **Systems & networking** | Linux · Proxmox · Network automation · Embedded firmware |
+| **Hardware & prototyping** | Microcontrollers · Raspberry Pi · CAD · 3D printing |
 
-## Contact & Freelance Inquiries
+## How I build
 
-I am currently open to freelance contracts, automation consulting, and technical hardware/software prototyping.
+- **Understand the system:** explore how the software, infrastructure, and hardware fit together.
+- **Keep it maintainable:** favor clear boundaries, readable code, and straightforward workflows.
+- **Prototype and refine:** test ideas in working systems and improve them through use.
 
-* 🌐 **Website:** [obsivium.com](https://obsivium.com)
-* 💼 **GitHub:** Explore my pinned repositories below for active codebases and case studies.
+## Work with me
+
+I'm open to freelance projects in automation, full-stack development, and hardware/software prototyping.
+
+**Find me at [obsivium.com](https://obsivium.com).** For bugs, ideas, or contributions, open an issue in the relevant repository.
